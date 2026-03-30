@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <string-array name="delivery_methods">
+        <item>Курьер</item>
+        <item>Самовывоз</item>
+        <item>Почта</item>
+    </string-array>
+    <string-array name="home_sort_options">
+        <item>По умолчанию</item>
+        <item>Цена: по возрастанию</item>
+        <item>Цена: по убыванию</item>
+        <item>Рейтинг: по возрастанию</item>
+        <item>Рейтинг: по убыванию</item>
+    </string-array>
+    <string-array name="order_statuses">
+        <item>Ожидается</item>
+        <item>Оформлен</item>
+        <item>Выполнен</item>
+    </string-array>
+    <string-array name="payment_methods">
+        <item>Наличными при получении</item>
+        <item>Картой при получении</item>
+        <item>Онлайн оплата</item>
+    </string-array>
+    <color name="brown">#6F4E37</color>
+    <color name="caramel">#D39B68</color>
+    <color name="cream">#FFF8EF</color>
+    <color name="divider">#E5D7C7</color>
+    <color name="forest">#506B52</color>
+    <color name="paper">#FFFDF8</color>
+    <color name="red_soft">#A74A4A</color>
+    <color name="sand">#E9DCCB</color>
+    <color name="text_primary">#2F241D</color>
+    <color name="text_secondary">#6B5B4D</color>
+    <color name="white">#FFFFFF</color>
+    <string name="about_us">О нас</string>
+    <string name="add_to_cart">В корзину</string>
+    <string name="admin_panel">Панель администратора</string>
+    <string name="app_name">BookShop</string>
+    <string name="auth_title">BookShop</string>
+    <string name="author">Автор</string>
+    <string name="back">Назад</string>
+    <string name="cart">Корзина</string>
+    <string name="checkout">Оформить заказ</string>
+    <string name="contacts">Контакты</string>
+    <string name="delivery_method">Способ доставки</string>
+    <string name="description">Описание</string>
+    <string name="email">Почта</string>
+    <string name="empty_cart">Корзина пока пустая</string>
+    <string name="empty_favorites">Избранных книг пока нет</string>
+    <string name="empty_orders">Заказов пока нет</string>
+    <string name="favorite">В избранное</string>
+    <string name="genre">Жанр</string>
+    <string name="genres">Жанры</string>
+    <string name="home">Главная</string>
+    <string name="login">Войти</string>
+    <string name="logout">Выйти</string>
+    <string name="name">Имя</string>
+    <string name="order_status">Статус заказа</string>
+    <string name="orders">Заказы</string>
+    <string name="password">Пароль</string>
+    <string name="payment_method">Способ оплаты</string>
+    <string name="phone">Телефон</string>
+    <string name="place_order">Подтвердить заказ</string>
+    <string name="price">Цена</string>
+    <string name="profile">Профиль</string>
+    <string name="rating">Рейтинг</string>
+    <string name="register">Регистрация</string>
+    <string name="reviews">Отзывы</string>
+    <string name="save_review">Сохранить отзыв</string>
+    <string name="search_books">Поиск книг</string>
+    <string name="sort_hint">Сортировка</string>
+    <string name="users">Пользователи</string>
+    <style name="Theme.BookShop" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brown</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/caramel</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/paper</item>
+        <item name="android:colorBackground">@color/cream</item>
+        <item name="android:statusBarColor">@color/brown</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+    </style>
+</resources>

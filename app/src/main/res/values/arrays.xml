@@ -1,0 +1,24 @@
+<resources>
+    <string-array name="home_sort_options">
+        <item>По умолчанию</item>
+        <item>Цена: по возрастанию</item>
+        <item>Цена: по убыванию</item>
+        <item>Рейтинг: по возрастанию</item>
+        <item>Рейтинг: по убыванию</item>
+    </string-array>
+    <string-array name="payment_methods">
+        <item>Наличными при получении</item>
+        <item>Картой при получении</item>
+        <item>Онлайн оплата</item>
+    </string-array>
+    <string-array name="delivery_methods">
+        <item>Курьер</item>
+        <item>Самовывоз</item>
+        <item>Почта</item>
+    </string-array>
+    <string-array name="order_statuses">
+        <item>Ожидается</item>
+        <item>Оформлен</item>
+        <item>Выполнен</item>
+    </string-array>
+</resources>

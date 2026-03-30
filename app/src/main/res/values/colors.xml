@@ -1,0 +1,13 @@
+<resources>
+    <color name="cream">#FFF8EF</color>
+    <color name="paper">#FFFDF8</color>
+    <color name="sand">#E9DCCB</color>
+    <color name="caramel">#D39B68</color>
+    <color name="brown">#6F4E37</color>
+    <color name="forest">#506B52</color>
+    <color name="text_primary">#2F241D</color>
+    <color name="text_secondary">#6B5B4D</color>
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#E5D7C7</color>
+    <color name="red_soft">#A74A4A</color>
+</resources>

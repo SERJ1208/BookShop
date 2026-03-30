@@ -1,0 +1,226 @@
+[
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_7.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_7.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_activity_book_detail.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\activity_book_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_activity_auth.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_ic_app_book.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\ic_app_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_10.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_10.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_ic_cart.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\ic_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_3.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_3.png"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_17.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_17.png"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_20.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_20.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_item_order.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\item_order.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_4.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_4.png"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_14.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_14.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_ic_book_placeholder.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\ic_book_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_11.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_11.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_dialog_checkout.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\dialog_checkout.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_18.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_18.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_ic_genres.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\ic_genres.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_item_book.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\item_book.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_5.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_5.png"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_15.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_15.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_bg_chip.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\bg_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\menu_admin_top_menu.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\menu\\admin_top_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_bg_screen.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\bg_screen.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_19.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_19.png"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_1.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_1.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_item_favorite.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\item_favorite.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_bg_secondary_button.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\bg_secondary_button.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_8.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_8.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_activity_admin.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\activity_admin.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_12.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_12.png"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_6.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_6.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_item_review.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\item_review.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_16.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_16.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_fragment_genres.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\fragment_genres.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_item_genre.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\item_genre.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_ic_heart.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\ic_heart.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_fragment_cart.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\fragment_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_2.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_2.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_item_admin_user.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\item_admin_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_bg_primary_button.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\bg_primary_button.xml"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_9.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_9.png"
+    },
+    {
+        "merged": "com.example.bookshop.app-debug-36:/drawable_book_13.png.flat",
+        "source": "com.example.bookshop.app-main-38:/drawable/book_13.png"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\layout_item_admin_order.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\layout\\item_admin_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-debug-36:\\menu_main_top_menu.xml.flat",
+        "source": "C:\\Users\\SERJ\\.gradle\\daemon\\9.0.0\\com.example.bookshop.app-main-38:\\menu\\main_top_menu.xml"
+    }
+]
